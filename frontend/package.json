@@ -1,0 +1,21 @@
+{
+  "name": "ela-organics",
+  "private": true,
+  "scripts": {
+    "start": "ng serve --proxy-config proxy.json",
+    "build": "ng build"
+  },
+  "dependencies": {
+    "@angular/common": "^21.0.0",
+    "@angular/compiler": "^21.0.0",
+    "@angular/core": "^21.0.0",
+    "@angular/platform-browser": "^21.0.0",
+    "@angular/forms": "^21.0.0",
+    "rxjs": "~7.8.2"
+  },
+  "devDependencies": {
+    "@angular/build": "^21.0.0",
+    "@angular/cli": "^21.0.0",
+    "typescript": "~5.9.2"
+  }
+}
